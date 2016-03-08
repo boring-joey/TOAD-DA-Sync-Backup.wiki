@@ -1,4 +1,3 @@
-## Installing
 **1.** Copy the contents of the downloaded plugin to the DirectAdmin plugin directory:
 > /usr/local/directadmin/plugins
 
