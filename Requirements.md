@@ -1,1 +1,5 @@
-Welcome to the TOAD-DA-Sync-Backup wiki!
+- DirectAdmin 1.4 higher
+- PHP 5.3 higher
+- "allow_url_fopen" enabled in PHP
+- Active license or trial with license token
+- Ioncube
