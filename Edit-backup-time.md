@@ -2,4 +2,4 @@ Your backups are scheduled with a cron on the server. You can edit the running t
 ```
 crontab -e
 ``` 
-For more information about cronjobs and times, [take a look here](http://www.adminschoice.com/crontab-quick-reference).
+For more information about cronjobs and timings, [take a look here](http://www.adminschoice.com/crontab-quick-reference).
